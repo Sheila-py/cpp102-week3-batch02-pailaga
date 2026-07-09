@@ -1,0 +1,6 @@
+Step 1: START
+Step 2: INPUT base
+Step 3: INPUT height
+Step 4: PROCESS area = base * height / 2  
+Step 5: DISPLAY area of triangle 
+Step 6: END

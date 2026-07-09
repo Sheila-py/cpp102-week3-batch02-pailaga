@@ -1,0 +1,10 @@
+START
+INPUT daily allowance
+INPUT number of days
+INPUT chore bonus
+
+PROCESS allowance total = daily allowance * number of days
+PROCESS total weekly allowance = allowance total + chore bonus
+
+DISPLAY total weekly allowance
+END

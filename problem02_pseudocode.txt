@@ -1,0 +1,6 @@
+START
+INPUT Base
+INPUT Height
+PROCESS Area = Base * Height / 2  
+DISPLAY "Area of Triangle  = ", Area of Triangle 
+END

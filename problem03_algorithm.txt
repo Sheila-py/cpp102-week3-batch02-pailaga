@@ -1,0 +1,6 @@
+Step 1: START
+Step 2: INPUT price per notebook
+Step 3: INPUT quantity
+Step 4: PROCESS item total = price per notebook * quantity
+Step 5: DISPLAY item total 
+Step 6: END

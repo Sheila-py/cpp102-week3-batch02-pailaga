@@ -1,0 +1,6 @@
+START
+INPUT WeeklyBudget
+INPUT TotalExpenses
+PROCESS RemainingBalance = WeeklyBudget - TotalExpenses
+DISPLAY "Remaining Balance = ", RemainingBalance
+END

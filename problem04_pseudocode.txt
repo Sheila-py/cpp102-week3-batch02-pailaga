@@ -1,0 +1,7 @@
+START
+INPUT Score1
+INPUT Score2
+INPUT Score3
+PROCESS Average = (Score1 + Score2 + Score3) / 3
+DISPLAY "Average Score = ", Average
+END

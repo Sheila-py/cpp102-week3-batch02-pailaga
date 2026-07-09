@@ -1,0 +1,7 @@
+Step 1: START
+Step 2: INPUT score 1
+Step 4: INPUT score 2
+Step 4: INPUT score 3
+Step 5: PROCESS average (score 1 + score 2 + score 3) / 3
+Step 6: DISPLAY average score
+Step 7: END

@@ -1,0 +1,6 @@
+START
+INPUT PricePerNotebook
+INPUT Quantity
+PROCESS ItemTotal = PricePerNotebook * Quantity
+DISPLAY "Item Total = ", ItemTotal
+END

@@ -1,0 +1,13 @@
+START
+INPUT Price of Item 1
+INPUT Quantity of Item 1
+INPUT Price of Item 2
+INPUT Quantity of Item 2
+INPUT Price of Item 3
+INPUT Quantity of Item 3
+PROCESS Item1Total = Price1 × Quantity1
+PROCESS Item2Total = Price2 × Quantity2
+PROCESS Item3Total = Price3 × Quantity3
+PROCESS TotalBill = Item1Total + Item2Total + Item3Total
+DISPLAY Total Bill
+END

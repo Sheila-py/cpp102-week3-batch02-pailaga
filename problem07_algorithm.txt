@@ -1,0 +1,10 @@
+START
+INPUT attendance score
+INPUT quiz average
+INPUT recitation score
+PROCESS attendance weight = attendance score × 0.20
+PROCESS quiz weight = quiz average × 0.30
+PROCESS recitation weight = recitation score × 0.50
+PROCESS overall performance score = attendance weight + quiz weight + recitation weight
+DISPLAY overall performance score
+END

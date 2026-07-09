@@ -1,0 +1,10 @@
+START
+INPUT DailyAllowance
+INPUT NumberOfDays
+INPUT ChoreBonus
+
+PROCESS AllowanceTotal = DailyAllowance * NumberOfDays
+PROCESS TotalWeeklyAllowance = AllowanceTotal + ChoreBonus
+
+DISPLAY "Total Weekly Allowance = ", TotalWeeklyAllowance
+END

@@ -1,0 +1,15 @@
+START
+INPUT Price1
+INPUT Quantity1
+INPUT Price2
+INPUT Quantity2
+INPUT Price3
+INPUT Quantity3
+
+PROCESS Item1Total = Price1 * Quantity1
+PROCESS Item2Total = Price2 * Quantity2
+PROCESS Item3Total = Price3 * Quantity3
+PROCESS TotalBill = Item1Total + Item2Total + Item3Total
+
+DISPLAY "Total Bill = ", TotalBill
+END

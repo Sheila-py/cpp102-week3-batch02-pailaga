@@ -1,0 +1,6 @@
+Step 1: START
+Step 2: INPUT weekly budget
+Step 3: INPUT total expenses
+Step 4: PROCESS remaining balance = weekly budget − total expenses
+Step 5: DISPLAY remaining balance
+Step 6: END
